@@ -1,7 +1,7 @@
 /* DetecCheun — Service Worker PWA (chemins relatifs, GitHub Pages ready) */
 'use strict';
 
-const CACHE_NAME = 'deteccheun-shell-v1';
+const CACHE_NAME = 'deteccheun-shell-v2';
 const TILE_CACHE = 'deteccheun-tiles-v1';
 const MAX_TILE_ENTRIES = 250;
 
